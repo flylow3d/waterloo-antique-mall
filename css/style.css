@@ -333,7 +333,7 @@ table.hours tr.closed td { color: var(--muted); }
   font-weight: 700; font-size: 0.9rem; border-radius: 999px;
   padding: 0.35rem 1rem; margin-top: 0.9rem; font-family: 'Lora', serif;
 }
-.open-badge .dot { width: 10px; height: 10px; border-radius: 50%; }
+.open-badge .dot { flex-shrink: 0; width: 10px; height: 10px; border-radius: 50%; }
 .open-badge.is-open { background: rgba(78, 133, 120, 0.15); color: var(--teal-deep); }
 .open-badge.is-open .dot { background: var(--teal); box-shadow: 0 0 0 4px rgba(78,133,120,0.25); }
 .open-badge.is-closed { background: rgba(156, 70, 50, 0.1); color: var(--brick-deep); }
